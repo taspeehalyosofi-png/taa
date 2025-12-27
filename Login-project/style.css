@@ -1,0 +1,23 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family: "Cairo", sans-serif; }
+body {
+background: linear-gradient(135deg, #7b91f6, #a35ef2);
+min-height:100vh; display:flex; align-items:center; justify-content:center;
+}
+.container { width:100%; max-width:420px; padding:20px; }
+ 
+.form-box { 
+	background:#fff; padding:28px; border-radius:12px; 
+	box-shadow:0 6px 20px rgba(0,0,0,0.12); text-align:center; 
+}
+h1 { margin-bottom:18px; font-size:26px; }
+.input-box input { 
+	width:100%; padding:12px 14px; margin:10px 0; border:1px solid #e2e6ef; 
+	border-radius:8px; font-size:15px; 
+}
+.btn { 
+	width:100%; padding:12px; border-radius:8px; border:none; margin-top:8px; 
+	background:#2f6be8; color:#fff; font-size:17px; cursor:pointer; 
+}
+.btn:hover { opacity:0.95; }
+.signup { margin-top:14px; font-size:14px; color:#666; }
+.signup a { color:#2f6be8; text-decoration:none; font-weight:600

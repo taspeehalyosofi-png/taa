@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>انشاءحساب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<div class="form-box">
+ <h1>انشاء حساب جديد</h1>
+<form onsubmit="signup(event)"> 
+	<div class="input-box"> 
+		<input id="newUser" type="text" placeholder="اسم المستخدم" required>
+</div>
+<div class="input-box"> 
+	<input id="newEmail" type="email" placeholder=" الابريد الالكتروني "
+</div>
+<div class="input-box"> 
+	<input id="newPass" type="password" placeholder="كلمةالمرور" required>
+ 
+</div>
+<button type="submit" class="btn">إنشاءحساب</button>
+<p class="signup">عندكحساب؟<a href="login.html">سجل الدخول </a></p>
+</form>
+</div>
+</div>
+<script> 
+	function signup(e) { 
+		e.preventDefault(); 
+		const user = document.getElementById('newUser').value.trim(); 
+		const email = document.getElementById('newEmail').value.trim(); 
+		const pass = document.getElementById('newPass').value;
+//تحقيق بسيط :مايكون حقول فاظية
+if (!user || !email || !pass) { 
+	alert('كمل الحقول لو سمحت ')
+return;
+}
+// نخزن بالحاسوب
+(localStorage) 
+localStorage.setItem('username', user); 
+localStorage.setItem('email', email); 
+localStorage.setItem('password', pass);
+		alert('تم انشاء الحساب بنجاح ')
+			window.location.href = 'login.html'; 
+		} 
+	</script> 
+</body>
+</html>
